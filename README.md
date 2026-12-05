@@ -8,7 +8,7 @@ I combine marine biology, behavioral neuroscience, and sound to investigate coas
 
 #### Featured Open Tools
 - **[ear-bin-to-wav](https://github.com):** Lightweight Python utility for converting raw binary (`.bin`) recordings from Ecological Acoustic Recorders (EAR) into open, standard `.wav` files for cross-platform acoustic analysis.
-- - **[pam-matlab-legacy](https://github.com):** Archived 2015 MATLAB script for EAR `.BIN` to `.WAV` batch conversion, preserved for reproducibility alongside its open-source Python successor.
+- **[pam-matlab-legacy](https://github.com):** Archived 2015 MATLAB script for EAR `.BIN` to `.WAV` batch conversion, preserved for reproducibility alongside its open-source Python successor.
 
 #### Connect & Explore
 - 🌐 Personal Website & Portfolio: [HeatherSpence.net](https://heatherspence.net)
