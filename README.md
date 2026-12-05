@@ -12,7 +12,7 @@ I combine marine biology, behavioral neuroscience, and sound to investigate coas
 
 #### Connect & Explore
 - 🌐 Personal Website & Portfolio: [HeatherSpence.net](https://heatherspence.net)
-- 🎧 Listen to Heather: [Heather's YouTube channel](https://www.youtube.com/@HeatherSpence)
+- 🎧 Hear Heather speak and her music: [Heather's YouTube channel](https://www.youtube.com/@HeatherSpence)
 
 ---
 
