@@ -1,16 +1,19 @@
-## Hi there 👋
+### Marine Biologist • Passive Acoustic Monitoring Innovator • Composer & Science Communicator
 
-<!--
-**heatherspencephd/heatherspencephd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I combine marine biology, behavioral neuroscience, and sound to investigate coastal ecosystems and build open, accessible tools for ocean soundscape literacy.
 
-Here are some ideas to get you started:
+- 🌊 **Focus Areas:** Passive acoustic monitoring (PAM), coral reef and coastal soundscapes, interspecies acoustic communication, citizen science, and transdisciplinary ocean advocacy.
+- 🛠️ **Open-Source Philosophy:** Making acoustic data workflows transparent, reproducible, and accessible to independent researchers, students, and coastal communities.
+- 🎶 **Initiatives:** Founder of **Ocean: World of Sound** | Principal Investigator & Researcher across Mesoamerican Reef and coastal monitoring networks globally
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Featured Open Tools
+- **[ear-bin-to-wav](https://github.com):** Lightweight Python utility for converting raw binary (`.bin`) recordings from Ecological Acoustic Recorders (EAR) into open, standard `.wav` files for cross-platform acoustic analysis.
+
+#### Connect & Explore
+- 🌐 Personal Website & Portfolio: [HeatherSpence.net](https://heatherspence.net)
+- 🎧 Listen to Heather: [Heather's YouTube channel](https://www.youtube.com/@HeatherSpence)
+
+---
+
+*Listening is central*
+
